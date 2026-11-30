@@ -352,3 +352,7 @@ NEXT_PUBLIC_API_BASE_URL=https://your-backend.up.railway.app
 Built with [NOAA NCEI](https://ncei.noaa.gov) · [OpenStreetMap](https://openstreetmap.org) · [NYISO](https://nyiso.com)
 
 </div>
+
+## File organization
+
+The Railway launch helper is in `scripts/start.sh`; `railway.toml` uses its new path. Backend, frontend, landing page, machine-learning code, Docker configuration and documentation remain in dedicated folders.
