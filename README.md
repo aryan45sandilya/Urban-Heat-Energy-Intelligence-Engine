@@ -356,3 +356,7 @@ Built with [NOAA NCEI](https://ncei.noaa.gov) · [OpenStreetMap](https://openstr
 ## File organization
 
 The Railway launch helper is in `scripts/start.sh`; `railway.toml` uses its new path. Backend, frontend, landing page, machine-learning code, Docker configuration and documentation remain in dedicated folders.
+
+## Walkthrough and local checks
+
+The validation guide separates serving checks from training and data leakage checks. See the [code walkthrough](docs/temporal-validation.md) and [local verification guide](docs/temporal-validation-checks.md).
